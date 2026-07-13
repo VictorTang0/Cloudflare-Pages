@@ -4,3 +4,10 @@ check_dom.js
 test_run.js
 test_run2.js
 *.log
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
